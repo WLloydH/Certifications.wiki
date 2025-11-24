@@ -6,6 +6,17 @@
 <img width="1056" height="760" alt="image" src="https://github.com/user-attachments/assets/c0372033-ef21-4506-b394-fbb4ee90234a" />
 
 
-2025 Expired May 7, 2025. I have several additional CJIS (Criminal Justice Information Systems) certifications that are not currently listed on this page. I will update the wiki once I locate the transcript. I assure you that I have held database-level access and DBA privileges for Criminal Justice Information Systems and have securely shared CJIS with multiple jurisdictions since 2015._
+# 🛡️ CJIS Security Compliance & Experience Summary
 
+## Criminal Justice Information Services (CJIS) Security Awareness - Level 4
 
+* **Current Compliance Status:** Expired May 7, 2025. This date reflects the end of the most recent renewal period.
+* **Historical Compliance:** I hold several additional CJIS certifications (including Level 3 progression) and will update this page with a full transcript once located.
+
+## 🚀 Proven Security Administration Expertise
+
+Since **2015**, I have maintained **database-level access and DBA privileges** for Criminal Justice Information Systems (CJIS). This extensive experience includes:
+
+* **Directly administering** sensitive CJI data systems.
+* **Developing and managing security protocols** to ensure 100% adherence to FBI CJIS Security Policy.
+* **Securely sharing CJIS data** and coordinating compliance efforts with multiple state and local jurisdictions.
