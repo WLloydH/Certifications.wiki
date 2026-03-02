@@ -6,8 +6,8 @@
 ## Criminal Justice Information Services (CJIS) Security Awareness - Level 4
 
 * **Current Compliance Status:** Expired May 7, 2025. This date reflects the end of the most recent renewal period.
+<img width="884" height="687" alt="image" src="https://github.com/user-attachments/assets/fbc6a093-2798-46f6-a04c-6b419367e6cb" />
 
-<img width="771" height="200" alt="image" src="https://github.com/user-attachments/assets/9cc8f1a0-0c77-475f-8f6b-649cbb3fc157" />
 
 ## 🚀 Proven Security Administration Expertise
 
